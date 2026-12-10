@@ -1,0 +1,16 @@
+Jan 15 10:00:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.100 port 22 ssh2
+Jan 15 10:00:05 server sshd[1235]: Failed password for invalid user root from 192.168.1.100 port 22 ssh2
+Jan 15 10:00:10 server sshd[1236]: Failed password for invalid user test from 192.168.1.100 port 22 ssh2
+Jan 15 10:00:15 server sshd[1237]: Failed password for invalid user user from 192.168.1.100 port 22 ssh2
+Jan 15 10:00:20 server sshd[1238]: Failed password for invalid user oracle from 192.168.1.100 port 22 ssh2
+Jan 15 10:00:25 server sshd[1239]: Failed password for invalid user postgres from 192.168.1.100 port 22 ssh2
+Jan 15 10:01:00 server sshd[1240]: Accepted password for alice from 10.0.0.50 port 22 ssh2
+Jan 15 10:02:00 server sshd[1241]: Failed password for bob from 192.168.1.101 port 22 ssh2
+Jan 15 10:02:05 server sshd[1242]: Failed password for bob from 192.168.1.101 port 22 ssh2
+Jan 15 10:02:10 server sshd[1243]: Failed password for bob from 192.168.1.101 port 22 ssh2
+Jan 15 10:02:15 server sshd[1244]: Failed password for bob from 192.168.1.101 port 22 ssh2
+Jan 15 10:03:00 server su[1245]: FAILED su for root by mallory
+Jan 15 10:03:05 server su[1246]: FAILED su for root by mallory
+Jan 15 10:03:10 server su[1247]: FAILED su for root by mallory
+Jan 15 10:03:15 server su[1248]: FAILED su for root by mallory
+Jan 15 10:03:20 server su[1249]: FAILED su for root by mallory
